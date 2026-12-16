@@ -12,16 +12,15 @@ This is a Java program that aims to be 1:1 simulation of the canteen of our univ
 
 Simply navigate the `misc` folder:   
 for additional documents such as, 
-- the final deliverable LaTeX [.zip]() file
-- research data findings [.pdf]()
-- power point presentation [.ppt]()
-- screenshots [.gif]()
+- the final deliverable LaTeX [.zip](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/LaTeX/group4_LaTeX.zip) file
+- research data findings [.pdf](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/canteenConsensus.pdf)
+- power point presentation [.pptx](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/group4.pptx)
+- screenshots [.gif](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/Screenshots/customerView.gif)
 
 
 Simply navigate to `fig` folder:     
 for figures such as,
-- raw diagrams [.png]()
-
+- raw diagrams [.png](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/dc15b7f906ccd7befa8476edc65251bc88cec9cd/fig)
 ---
 
 ### Table of contents
