@@ -13,17 +13,20 @@ This is a Java program that aims to be a 1:1 simulation of the canteen of our un
 For the main code, navigate the `Java` folder
 - CanteenSimulator[.java](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/cf28f9423f7d9b8040df8e5487296d11a3c845e8/Java)
 
-Simply navigate the `misc` folder:   
+
+For the deliverables, navigate the `deliverables` folder
+
+Simply open the `misc` folder:   
 for additional documents such as, 
-- the final deliverable LaTeX [.zip](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/LaTeX/group4_LaTeX.zip) file
-- research data findings [.pdf](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/canteenConsensus.pdf)
-- power point presentation [.pptx](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/group4.pptx)
-- screenshots [.gif](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/Screenshots/customerView.gif)
+- the final deliverable LaTeX [.zip](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc/LaTeX/group4_LaTeX.zip) file
+- research data findings [.pdf](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc/canteenConsensus.pdf)
+- power point presentation [.pptx](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc//group4.pptx)
+- screenshots [.gif](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc/Screenshots/customerView.gif)
 
 
-Simply navigate to `fig` folder:     
+Simply open the `fig` folder:     
 for figures such as,
-- raw diagrams [.png](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/dc15b7f906ccd7befa8476edc65251bc88cec9cd/fig)
+- raw diagrams [.png](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc/fig)
 ---
 
 ### Table of contents
