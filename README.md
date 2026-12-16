@@ -26,7 +26,7 @@ for additional documents such as,
 
 Simply open the `fig` folder:     
 for figures such as,
-- raw diagrams [.png](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/misc/fig)
+- raw diagrams [.png](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/deliverables/fig)
 ---
 
 ### Table of contents
