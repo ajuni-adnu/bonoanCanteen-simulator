@@ -4,14 +4,14 @@
 
 ### Short Overview
 
-This is a Java program that aims to be 1:1 simulation of the canteen of our university, this project was made in accordance from the curriculm of the course Object-Oriented Programming. 
+This is a Java program that aims to be a 1:1 simulation of the canteen of our university, this project was made in accordance from the curriculm of the course Object-Oriented Programming. 
 
 ---
 
 #### Navigation
 
 For the main code, navigate the `Java` folder
-- CanteenSimulator[.java](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/dc15b7f906ccd7befa8476edc65251bc88cec9cd/Java)
+- CanteenSimulator[.java](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/cf28f9423f7d9b8040df8e5487296d11a3c845e8/Java)
 
 Simply navigate the `misc` folder:   
 for additional documents such as, 
@@ -49,7 +49,7 @@ For local install or self-host:
 git clone https://github.com/ajuni-adnu/bonoanCanteen-simulator.git  
 ```
 
-2. Open project folder, open `Java` folder, open CanteenSimulator.java, and run in order:
+2. Open project folder, open `Java` folder, open CanteenSimulator.java, and run the following code in your CLI:
 
 ```bash
 javac *.java
