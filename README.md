@@ -10,6 +10,9 @@ This is a Java program that aims to be 1:1 simulation of the canteen of our univ
 
 #### Navigation
 
+For the main code, navigate the `Java` folder
+- CanteenSimulator[.java](https://github.com/ajuni-adnu/bonoanCanteen-simulator/tree/dc15b7f906ccd7befa8476edc65251bc88cec9cd/Java)
+
 Simply navigate the `misc` folder:   
 for additional documents such as, 
 - the final deliverable LaTeX [.zip](https://github.com/ajuni-adnu/bonoanCanteen-simulator/blob/main/misc/LaTeX/group4_LaTeX.zip) file
@@ -46,7 +49,7 @@ For local install or self-host:
 git clone https://github.com/ajuni-adnu/bonoanCanteen-simulator.git  
 ```
 
-2. Open project folder and open CanteenSimulator.java, run in order:
+2. Open project folder, open `Java` folder, open CanteenSimulator.java, and run in order:
 
 ```bash
 javac *.java
